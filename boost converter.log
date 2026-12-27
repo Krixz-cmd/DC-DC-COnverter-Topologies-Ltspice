@@ -1,0 +1,24 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\KR17\OneDrive\Documents\boost converter.net
+Start Time: Sun Dec 27 13:30:55 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+C:\Users\KR17\OneDrive\Documents\boost converter.net(7): Limiting rise time to 3e-07.
+
+V2 N004 0 PULSE(0 12 0 0 0 7u 10u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\KR17\OneDrive\Documents\boost converter.net(7): Limiting fall time to 3e-07.
+
+V2 N004 0 PULSE(0 12 0 0 0 7u 10u)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.508 seconds.
+
+Files loaded:
+C:\Users\KR17\OneDrive\Documents\boost converter.net
+C:\Users\KR17\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\KR17\AppData\Local\LTspice\lib\cmp\standard.mos
+
